@@ -1,0 +1,19 @@
+{
+    "name": "miguelmaldonado/pooconphppsr",
+    "description": "Implementación de PSR en el ejercicio de Vehiculos",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Miguel",
+            "email": "infantemiguel051@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Controller\\": "src/Controller/",
+            "Model\\": "src/Model/",
+            "View\\": "src/View/"
+        }
+    }
+}
