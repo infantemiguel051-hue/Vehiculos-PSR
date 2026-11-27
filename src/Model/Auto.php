@@ -2,6 +2,8 @@
 
 namespace Model;
 
+use Model\Vehiculo;
+
 class Auto extends Vehiculo
 {
     private int $numeroPuertas;

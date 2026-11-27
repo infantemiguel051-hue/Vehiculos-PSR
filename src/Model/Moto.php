@@ -2,6 +2,8 @@
 
 namespace Model; 
 
+use Model\Vehiculo;
+
 class Moto extends Vehiculo
 {
     private int $cilindrada;
